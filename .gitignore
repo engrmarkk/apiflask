@@ -139,4 +139,4 @@ dmypy.json
 /scripts
 .gitignore
 node_modules
-config.bat
+.vscode
